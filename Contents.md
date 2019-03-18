@@ -1,0 +1,4 @@
+- About
+- Getting Started
+- Commands
+- Settings
