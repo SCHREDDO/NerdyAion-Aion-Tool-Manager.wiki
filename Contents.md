@@ -1,4 +1,3 @@
-# Contents
 - About
 - Commands
 - Settings
