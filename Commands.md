@@ -18,7 +18,7 @@ clear
 ## Command "info"
 Shows informations about NerdyAvion
 ```console
-inso
+info
 ```
 ## Command "help"
 Shows a list of commands and paths or informations about a the `<command>`.
